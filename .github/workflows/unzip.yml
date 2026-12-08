@@ -1,23 +1,33 @@
-name: Unpack Academy Archive
+name: Unpack Academy
 on:
+  workflow_dispatch:
   push:
     paths:
-      - 'WAK_Academy_Part*.zip'
+      - 'WAK_Academy_*.zip'
+
 permissions:
   contents: write
+
 jobs:
   unpack:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract both parts and clean up zips
+
+      - name: Unpack without overwriting or deleting
         run: |
-          for z in WAK_Academy_Part*.zip; do
-            unzip -o "$z"
-            rm "$z"
+          shopt -s nullglob
+          for z in WAK_Academy_*.zip; do
+            echo "Unpacking $z"
+            unzip -n "$z"
           done
-          git config user.name "W.A.K. Hodge"
-          git config user.email "wollygollymolly@gmail.com"
+
+      - name: Commit unpacked files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Unpack W.A.K. Hodge Learning Academy archive (174 sealed files)"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Unpack academy archives [skip ci]"
+            git push
+          fi
