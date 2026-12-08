@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'WAK_Academy_*.zip'
+      - '**.zip'
 
 permissions:
   contents: write
@@ -14,13 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Unpack without overwriting or deleting
+      - name: Find and safely unpack all zips
         run: |
-          shopt -s nullglob
-          for z in WAK_Academy_*.zip; do
-            echo "Unpacking $z"
-            unzip -n "$z"
-          done
+          echo "=== Zip files found in repo ==="
+          find . -maxdepth 4 -iname "*.zip"
+          find . -maxdepth 4 -iname "*WAK_Academy*.zip" -execdir unzip -n {} \;
+          echo "=== Total non-git files in repo ==="
+          find . -not -path './.git*' -type f | wc -l
 
       - name: Commit unpacked files
         run: |
