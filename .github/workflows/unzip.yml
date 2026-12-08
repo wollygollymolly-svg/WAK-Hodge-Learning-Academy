@@ -1,0 +1,23 @@
+name: Unpack Academy Archive
+on:
+  push:
+    paths:
+      - 'WAK_Academy_Part*.zip'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract both parts and clean up zips
+        run: |
+          for z in WAK_Academy_Part*.zip; do
+            unzip -o "$z"
+            rm "$z"
+          done
+          git config user.name "W.A.K. Hodge"
+          git config user.email "wollygollymolly@gmail.com"
+          git add -A
+          git commit -m "Unpack W.A.K. Hodge Learning Academy archive (174 sealed files)"
+          git push
