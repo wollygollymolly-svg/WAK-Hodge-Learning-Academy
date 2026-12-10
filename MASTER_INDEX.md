@@ -1,0 +1,276 @@
+# W.A.K. Hodge Archive — Master Index
+
+- **Total Files Indexed:** 256
+- **Unique SHA-256 Artifacts:** 169
+
+## 01_Lean4_Proofs (69 files)
+
+- `Bilateral Collatz(1).lean-fc7ab5312f7cc2b5.txt` (443 B) — SHA256: `901966775644...`
+- `Claudia (1).lean-a4561e6bfbdcd2a8.txt` (623 B) — SHA256: `d04c68b95db3...`
+- `Claudia (1).lean-fc7ab5312f7cc2b5.txt` (623 B) — SHA256: `d04c68b95db3...` *(duplicate of `01_Lean4_Proofs/Claudia (1).lean-a4561e6bfbdcd2a8.txt`)*
+- `Collatzproofsolved(1).lean-2c1164da650c51d4.txt` (1,608 B) — SHA256: `a443c8442641...`
+- `Collatzproofsolved(1).lean-eca4b16cb9ccbc66.txt` (1,608 B) — SHA256: `a443c8442641...` *(duplicate of `01_Lean4_Proofs/Collatzproofsolved(1).lean-2c1164da650c51d4.txt`)*
+- `kaddydaddy (1).lean-2658623c4d302a64.txt` (4,744 B) — SHA256: `bddf16e77e18...`
+- `kaddydaddy (1).lean-4263206396bddbab.txt` (4,744 B) — SHA256: `bddf16e77e18...` *(duplicate of `01_Lean4_Proofs/kaddydaddy (1).lean-2658623c4d302a64.txt`)*
+- `kaddydaddy (1).lean-fc7ab5312f7cc2b5.txt` (4,744 B) — SHA256: `bddf16e77e18...` *(duplicate of `01_Lean4_Proofs/kaddydaddy (1).lean-2658623c4d302a64.txt`)*
+- `leanclean.lean-a16df80e14cbfaa7.txt` (622 B) — SHA256: `670d49febc90...`
+- `Leanneedfix (1).lean-981ca86e4189a117.txt` (1,714 B) — SHA256: `b5e3009983a0...`
+- `Leanneedfix (1).lean-eca4b16cb9ccbc66.txt` (1,714 B) — SHA256: `b5e3009983a0...` *(duplicate of `01_Lean4_Proofs/Leanneedfix (1).lean-981ca86e4189a117.txt`)*
+- `LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt` (2,907 B) — SHA256: `cad0dce83306...`
+- `LeanWebDownload (0).lean (1)-fc7ab5312f7cc2b5.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (0).lean (2)-392e99af72f0e3aa.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (0).lean (2)-a4561e6bfbdcd2a8.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (0).lean (2)-fc7ab5312f7cc2b5.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (0).lean-392e99af72f0e3aa.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (0).lean-fc7ab5312f7cc2b5.txt` (2,907 B) — SHA256: `cad0dce83306...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (0).lean (1)-392e99af72f0e3aa.txt`)*
+- `LeanWebDownload (1).lean-166253629ee83ad1.txt` (497 B) — SHA256: `937a4c423f5f...`
+- `LeanWebDownload (1).lean-a4561e6bfbdcd2a8.txt` (497 B) — SHA256: `937a4c423f5f...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (1).lean-166253629ee83ad1.txt`)*
+- `LeanWebDownload (1).lean-fc7ab5312f7cc2b5.txt` (497 B) — SHA256: `937a4c423f5f...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload (1).lean-166253629ee83ad1.txt`)*
+- `LeanWebDownload.lean (1)-0cf29a82972b081a.txt` (7,178 B) — SHA256: `f2a4ff00d842...`
+- `LeanWebDownload.lean (1)-35fdae9e4d939386.txt` (7,178 B) — SHA256: `f2a4ff00d842...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (1)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (1)-97cff1f943e7925c.txt` (7,178 B) — SHA256: `f2a4ff00d842...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (1)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (1)-b4fd1135b3450304.txt` (7,178 B) — SHA256: `f2a4ff00d842...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (1)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (1)-d97ba75703884cac.txt` (7,178 B) — SHA256: `f2a4ff00d842...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (1)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (10)-81cc9929e21d5736.txt` (5,718 B) — SHA256: `04c15b88a9da...`
+- `LeanWebDownload.lean (10)-97cff1f943e7925c.txt` (5,718 B) — SHA256: `04c15b88a9da...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (10)-81cc9929e21d5736.txt`)*
+- `LeanWebDownload.lean (10)-b77d5bf092a96bc7.txt` (5,718 B) — SHA256: `04c15b88a9da...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (10)-81cc9929e21d5736.txt`)*
+- `LeanWebDownload.lean (10)-eca4b16cb9ccbc66.txt` (5,718 B) — SHA256: `04c15b88a9da...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (10)-81cc9929e21d5736.txt`)*
+- `LeanWebDownload.lean (2)-0cf29a82972b081a.txt` (20,169 B) — SHA256: `5a34c4705600...`
+- `LeanWebDownload.lean (2)-35fdae9e4d939386.txt` (20,169 B) — SHA256: `5a34c4705600...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (2)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (2)-97cff1f943e7925c.txt` (20,169 B) — SHA256: `5a34c4705600...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (2)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (2)-b4fd1135b3450304.txt` (20,169 B) — SHA256: `5a34c4705600...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (2)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (2)-fd432f12bef4fe34.txt` (20,169 B) — SHA256: `5a34c4705600...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (2)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (3)-0cf29a82972b081a.txt` (2,611 B) — SHA256: `df702e3d4d6b...`
+- `LeanWebDownload.lean (3)-35fdae9e4d939386.txt` (2,611 B) — SHA256: `df702e3d4d6b...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (3)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (3)-97cff1f943e7925c.txt` (2,611 B) — SHA256: `df702e3d4d6b...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (3)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (3)-a4a1465a3ff4b318.txt` (2,611 B) — SHA256: `df702e3d4d6b...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (3)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (3)-b4fd1135b3450304.txt` (2,611 B) — SHA256: `df702e3d4d6b...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (3)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (3)-dcf9df8b52240758.txt` (2,611 B) — SHA256: `df702e3d4d6b...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (3)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (4)-0cf29a82972b081a.txt` (3,417 B) — SHA256: `c50cbf9a47f1...`
+- `LeanWebDownload.lean (4)-35fdae9e4d939386.txt` (3,417 B) — SHA256: `c50cbf9a47f1...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (4)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (4)-97cff1f943e7925c.txt` (3,417 B) — SHA256: `c50cbf9a47f1...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (4)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (4)-b4fd1135b3450304.txt` (3,417 B) — SHA256: `c50cbf9a47f1...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (4)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (5)-0cf29a82972b081a.txt` (3,800 B) — SHA256: `1efe4314b144...`
+- `LeanWebDownload.lean (5)-35fdae9e4d939386.txt` (3,800 B) — SHA256: `1efe4314b144...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (5)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (5)-97cff1f943e7925c.txt` (3,800 B) — SHA256: `1efe4314b144...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (5)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (5)-b4fd1135b3450304.txt` (3,800 B) — SHA256: `1efe4314b144...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (5)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (6)-0cf29a82972b081a.txt` (5,917 B) — SHA256: `118e8a8a07ce...`
+- `LeanWebDownload.lean (6)-35fdae9e4d939386.txt` (5,917 B) — SHA256: `118e8a8a07ce...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (6)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (6)-97cff1f943e7925c.txt` (5,917 B) — SHA256: `118e8a8a07ce...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (6)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (6)-c12746ea3e72aa38.txt` (5,917 B) — SHA256: `118e8a8a07ce...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (6)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (7)-0cf29a82972b081a.txt` (3,271 B) — SHA256: `702277f0dfc0...`
+- `LeanWebDownload.lean (7)-35fdae9e4d939386.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (7)-97cff1f943e7925c.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (8)-0cf29a82972b081a.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (8)-35fdae9e4d939386.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (8)-97cff1f943e7925c.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (8)-e9a9d7cfa89959ef.txt` (3,271 B) — SHA256: `702277f0dfc0...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (7)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (9)-0cf29a82972b081a.txt` (4,097 B) — SHA256: `ae47d91cdea3...`
+- `LeanWebDownload.lean (9)-35fdae9e4d939386.txt` (4,097 B) — SHA256: `ae47d91cdea3...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (9)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean (9)-97cff1f943e7925c.txt` (4,097 B) — SHA256: `ae47d91cdea3...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean (9)-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean-0cf29a82972b081a.txt` (2,978 B) — SHA256: `e7aa92019bd2...`
+- `LeanWebDownload.lean-35fdae9e4d939386.txt` (2,978 B) — SHA256: `e7aa92019bd2...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean-a4a1465a3ff4b318.txt` (2,978 B) — SHA256: `e7aa92019bd2...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean-b4fd1135b3450304.txt` (2,978 B) — SHA256: `e7aa92019bd2...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean-0cf29a82972b081a.txt`)*
+- `LeanWebDownload.lean-e9f2e9b788ce1898.txt` (2,978 B) — SHA256: `e7aa92019bd2...` *(duplicate of `01_Lean4_Proofs/LeanWebDownload.lean-0cf29a82972b081a.txt`)*
+- `rebilatral colatz (1).lean-fc7ab5312f7cc2b5.txt` (1,030 B) — SHA256: `600928251860...`
+
+## 02_Simulators_UI (35 files)
+
+- `archive_browser.html` (6,643,754 B) — SHA256: `f831c1b3fe98...`
+- `Educational Equivalence-402e2591ac03d699.html` (16,148 B) — SHA256: `8aaddb70e597...`
+- `fathers-intent-portfolio-e9b0002963142a5b.html` (16,601 B) — SHA256: `b09ee4a70756...`
+- `gemini_gems_data.html` (12,224 B) — SHA256: `25c5b40a1297...`
+- `Gemini_Generated_Image_.png.html` (1,540,244 B) — SHA256: `9e558aa4a116...`
+- `Gemini_Generated_Image_.png_copy1.html` (1,282,608 B) — SHA256: `996069753a88...`
+- `Gemini_Generated_Image_2cbmrg2cbmrg2cbm.png.html` (2,345,432 B) — SHA256: `06d8ebc141a7...`
+- `Gemini_Generated_Image_6bqm7h6bqm7h6bqm.png.html` (1,940,144 B) — SHA256: `e82031c6452f...`
+- `Gemini_Generated_Image_qazufzqazufzqazu.png.html` (1,524,588 B) — SHA256: `0b3381214586...`
+- `Gemini_Generated_Image_sps5sxsps5sxsps5.png.html` (2,095,896 B) — SHA256: `7bccf5eda131...`
+- `Gemini_Generated_Image_wua5ovwua5ovwua5.png.html` (1,416,732 B) — SHA256: `c1e68a08db67...`
+- `gemini_scheduled_actions_data.html` (2,092 B) — SHA256: `0cc72d0face1...`
+- `index-59f0eaa3524fafcb.html` (9,307 B) — SHA256: `24e5d9943618...`
+- `Investee_Prospectus_Quantum_Rims-2c6f197e6bba938c.html` (5,918 B) — SHA256: `22bdff4f7885...`
+- `Investee_Prospectus_Quantum_Rims-e8a84ebb719ac428.html` (5,918 B) — SHA256: `22bdff4f7885...` *(duplicate of `02_Simulators_UI/Investee_Prospectus_Quantum_Rims-2c6f197e6bba938c.html`)*
+- `kadifact_monaco_rain-2c6f197e6bba938c.html` (49,864 B) — SHA256: `1f136094b41b...`
+- `kadifact_monaco_rain-b8235c2d740debad.html` (49,864 B) — SHA256: `1f136094b41b...` *(duplicate of `02_Simulators_UI/kadifact_monaco_rain-2c6f197e6bba938c.html`)*
+- `learning_adventures_3quation-a945643a9d2a78fc.html` (18,437 B) — SHA256: `6a8ef255cc8a...`
+- `Samsung account Privacy Notice-47fe48aa179ba0aa.html` (49,629 B) — SHA256: `f927c9c08cfe...`
+- `The Emotional Blueprint of the Un-128eecec8a77daf0.html` (304,223 B) — SHA256: `acf02b31ed78...`
+- `The Emotional Blueprint of the Un-5907956fa06c18d6.html` (304,223 B) — SHA256: `acf02b31ed78...` *(duplicate of `02_Simulators_UI/The Emotional Blueprint of the Un-128eecec8a77daf0.html`)*
+- `The Emotional Blueprint of the Un-b88cebbe7f9cfdaa.html` (304,223 B) — SHA256: `acf02b31ed78...` *(duplicate of `02_Simulators_UI/The Emotional Blueprint of the Un-128eecec8a77daf0.html`)*
+- `The Emotional Blueprint of the Un-c7ea0f71cf3952b8.html` (304,223 B) — SHA256: `acf02b31ed78...` *(duplicate of `02_Simulators_UI/The Emotional Blueprint of the Un-128eecec8a77daf0.html`)*
+- `Thyrrin v1-f547f075e2204165.html` (8,349 B) — SHA256: `95d956b581e8...`
+- `Titan-Nexus Multi-Domain Framewor-f800b9d9a0945840.html` (19,448 B) — SHA256: `4d74c94bd0d5...`
+- `Titan_Build_Profit_Interface-907f03435dc84e2f.html` (5,751 B) — SHA256: `cb60c88e3e52...`
+- `Trade-Lang FlowEngine Dashboard-1cc5432b02e79eea.html` (13,509 B) — SHA256: `7fcf1579e4dd...`
+- `Trekstar Firefly-2284b3368e4f6729.html` (7,960 B) — SHA256: `d3c91840c80e...`
+- `Trekstar Firefly-a238a38a13d614fa.html` (7,960 B) — SHA256: `d3c91840c80e...` *(duplicate of `02_Simulators_UI/Trekstar Firefly-2284b3368e4f6729.html`)*
+- `W.A.K. Interactive Simulator v2-210e44fada847baa.html` (14,150 B) — SHA256: `2b967f2a1d2a...`
+- `W.A.K. Interactive Simulator-b53ddf9bf5fc8d74.html` (12,871 B) — SHA256: `b0ea3c4fda6c...`
+- `WAK_HODGE_PROVENANCE_MAP-f92bf10392c1f34d.html` (20,123 B) — SHA256: `2cc58efd75b0...`
+- `‎Gemini - direct access to Google AI.html` (26 B) — SHA256: `7d8b73582fe8...`
+- `‎Gemini - direct access to Google AI_copy1.html` (26 B) — SHA256: `7d8b73582fe8...` *(duplicate of `02_Simulators_UI/‎Gemini - direct access to Google AI.html`)*
+- `‎Gemini - direct access to Google AI_copy2.html` (26 B) — SHA256: `7d8b73582fe8...` *(duplicate of `02_Simulators_UI/‎Gemini - direct access to Google AI.html`)*
+
+## 03_Python_Code_Data (51 files)
+
+- `_Ampathical Logic and the Zerost Spiral.txt-info.json` (2,505 B) — SHA256: `6fd0bda55482...`
+- `applet_access_history-8444192d7dd41aea.json` (893 B) — SHA256: `cf7d1087ba7d...`
+- `applet_access_history-951dca2f6802aaff.json` (893 B) — SHA256: `cf7d1087ba7d...` *(duplicate of `03_Python_Code_Data/applet_access_history-8444192d7dd41aea.json`)*
+- `ARK.yml.txt-info.json` (2,471 B) — SHA256: `96f58ef8798a...`
+- `atomabreath.txt-info.json` (2,476 B) — SHA256: `5481b5c440f7...`
+- `Blocked Addresses.json` (51 B) — SHA256: `4c68b332c41b...`
+- `Briefing Document_ Quantum Rim System, Fleet Profit Models, and the Gemini Protocol metadata.json` (1,834 B) — SHA256: `d3dea51f8aeb...`
+- `Conversation with Gemini_If I put it in a Elon...-info.json` (2,112 B) — SHA256: `cbf09c6f0991...`
+- `conversation_thread-18fd1d5b1b6453e8.json` (16,235 B) — SHA256: `a9d43f552fd5...`
+- `copilot_image_1754170529780.jpg-info.json` (2,494 B) — SHA256: `0455e9788e1a...`
+- `copilot_image_1754272595455.jpg-info.json` (2,494 B) — SHA256: `1779e18d6a0b...`
+- `copilot_image_1754356137368.jpg-info.json` (2,494 B) — SHA256: `19af8d0b687e...`
+- `Copy of Gemini_Generated_Image_afwu48afwu48afwu.jpg-info.json` (2,080 B) — SHA256: `375ba45a5680...`
+- `Copy of Gemini_Generated_Image_vtvhgbvtvhgbvtvh.jpg-info.json` (2,080 B) — SHA256: `233efa374605...`
+- `e9_burst_map_coordinates-2edc4a694ac2fc83.csv` (645 B) — SHA256: `e8cc2eafbc3b...`
+- `efficiency_report-75b4a6c5ad97acf9.csv` (414 B) — SHA256: `3f87b6ca431a...`
+- `efficiency_report-c0052547cff95ec5.csv` (414 B) — SHA256: `3f87b6ca431a...` *(duplicate of `03_Python_Code_Data/efficiency_report-75b4a6c5ad97acf9.csv`)*
+- `efficiency_report-feba1013e4bddcda.csv` (414 B) — SHA256: `3f87b6ca431a...` *(duplicate of `03_Python_Code_Data/efficiency_report-75b4a6c5ad97acf9.csv`)*
+- `Gemini Gems-info.json` (1,969 B) — SHA256: `71e660e6e998...`
+- `Gemini_Generated_Image_.png metadata.json` (263 B) — SHA256: `d713fbb86fd7...`
+- `Gemini_Generated_Image_.png metadata_copy1.json` (263 B) — SHA256: `15255928ef48...`
+- `Gemini_Generated_Image_2cbmrg2cbmrg2cbm.png metadata.json` (279 B) — SHA256: `6d7038fada8e...`
+- `Gemini_Generated_Image_6bqm7h6bqm7h6bqm.png metadata.json` (279 B) — SHA256: `16c49b2f44bc...`
+- `Gemini_Generated_Image_afwu48afwu48afwu.jpg-info.json` (2,070 B) — SHA256: `685f174c27cc...`
+- `Gemini_Generated_Image_q46vmsq46vmsq46v (1).jpg-info.json` (2,074 B) — SHA256: `ac93f1c81ef2...`
+- `Gemini_Generated_Image_qazufzqazufzqazu.png metadata.json` (279 B) — SHA256: `d761d27dd26f...`
+- `Gemini_Generated_Image_sps5sxsps5sxsps5.png metadata.json` (279 B) — SHA256: `f651efa00538...`
+- `Gemini_Generated_Image_vtvhgbvtvhgbvtvh.jpg-info.json` (2,070 B) — SHA256: `076eaa5064ca...`
+- `Gemini_Generated_Image_wua5ovwua5ovwua5.png metadata.json` (279 B) — SHA256: `46a92644f7a6...`
+- `gemini_generated_video_b6cb8456.mp4-info(1).json` (2,213 B) — SHA256: `25b3ddbccb32...`
+- `gemini_generated_video_b6cb8456.mp4-info.json` (2,213 B) — SHA256: `4e180a2609c5...`
+- `gemini_generated_video_fc552845.mp4-info.json` (2,031 B) — SHA256: `23625ddbcd4a...`
+- `gemini_handoff_wak_hodge_ip_package.json` (36,088 B) — SHA256: `d173b6a1cf26...`
+- `gemini_handoff_wak_hodge_ip_package.json-info.json` (2,222 B) — SHA256: `c2421f4d3503...`
+- `Gemini_s Photos-Style Drive_Docs Integration-info.json` (2,189 B) — SHA256: `fd1dd824b511...`
+- `Gmail-info.json` (2,001 B) — SHA256: `4dba40f9a0ef...`
+- `https_gemini..txt-info.json` (2,043 B) — SHA256: `591c461c40eb...`
+- `https_mixkit..txt-info.json` (2,042 B) — SHA256: `bcf56adb3f27...`
+- `https_www.ins.txt-info.json` (2,042 B) — SHA256: `658849ef0777...`
+- `image_1751483926112.jpg-info.json` (2,486 B) — SHA256: `de94e26d8c29...`
+- `Lil liaim-info.json` (2,935 B) — SHA256: `f75cba62cd71...`
+- `mesh_efficiency_data-602b0fac5f5bca26.csv` (111 B) — SHA256: `5b00ea7c092c...`
+- `Screenshot_2025-07-28-16-26-51-728.jpg-info.json` (2,501 B) — SHA256: `90dfa0d7c914...`
+- `sha256_manifest-ed4e7b826806d01e.json` (3,091 B) — SHA256: `e970884ecf6b...`
+- `Untitled Meeting - 2026_11_27 17_53 UTC - Notes by Gemini-info.json` (2,111 B) — SHA256: `b4ce2423c54a...`
+- `Vacation Responder.json` (159 B) — SHA256: `06f32fc7deba...`
+- `wak-hodge-unified-803cc4efc44bc6be.json` (914 B) — SHA256: `e627800c2f90...`
+- `WAK_HODGE_RECORD-f92bf10392c1f34d.json` (4,838 B) — SHA256: `015e8b56e93f...`
+- `‎Gemini - direct access to Google AI metadata.json` (272 B) — SHA256: `42cdc9c3eae5...`
+- `‎Gemini - direct access to Google AI metadata_copy1.json` (272 B) — SHA256: `d3b38f5e841f...`
+- `‎Gemini - direct access to Google AI metadata_copy2.json` (272 B) — SHA256: `1d2c34543d25...`
+
+## 04_Architecture_Docs (18 files)
+
+- ` (∂t=-018c37c890d88c63.docx` (8,296 B) — SHA256: `d42541da94d6...`
+- ` (∂t=-52fe0e27db6030ee.docx` (8,296 B) — SHA256: `d42541da94d6...` *(duplicate of `04_Architecture_Docs/ (∂t=-018c37c890d88c63.docx`)*
+- `0011 = 0, 0111 -3-928604f7a30a8670.docx` (8,144 B) — SHA256: `4b3e85373943...`
+- `136caseron-6f834c5503aecaac.docx` (27,315 B) — SHA256: `8f929c9088cc...`
+- `Artifact_Stop_Ledger-a1b807fbd91ceb70.docx` (37,282 B) — SHA256: `724765d85476...`
+- `Briefing Document_ Quantum Rim System, Fleet Profit Models, and the Gemini Protocol.md` (8,966 B) — SHA256: `368eb2310df2...`
+- `Conversation with Gemini_If I put it in a Elon.._.docx` (3,122,141 B) — SHA256: `b06f00f8d155...`
+- `Document (1)-cd53b6f23990c544.docx` (28,100 B) — SHA256: `32c458cddcf0...`
+- `Drone-e5571e3cb15b5c5b.docx` (223,534 B) — SHA256: `5cb6a11f8887...`
+- `exportedfile-5d6f38a8304de01a.docx` (28,734 B) — SHA256: `2b15d3264c1b...`
+- `Fractbloom-9503ac6d82f3a640.docx` (24,275 B) — SHA256: `7e5af52f47b5...`
+- `Fractbloom-993dfc8af76e59af.docx` (24,275 B) — SHA256: `7e5af52f47b5...` *(duplicate of `04_Architecture_Docs/Fractbloom-9503ac6d82f3a640.docx`)*
+- `Recognition_Over_Reality_WHodge-c006f11242cda7c3.docx` (17,950 B) — SHA256: `859523792672...`
+- `Symmetrical-Computing-Machine -e2208974c36ec810.odt` (17,510,770 B) — SHA256: `6f5d234de4cd...`
+- `technical_architectu_177627151518-2c21c737389d9623.docx` (30,259 B) — SHA256: `e1578ef16909...`
+- `technical_architectu_177627151518-5da8ee37ce5b49bd.docx` (30,259 B) — SHA256: `e1578ef16909...` *(duplicate of `04_Architecture_Docs/technical_architectu_177627151518-2c21c737389d9623.docx`)*
+- `Trearsrry-25c5b0b721435c4b.docx` (219,126 B) — SHA256: `1580488970bb...`
+- `Untitled Meeting - 2026_11_27 17_53 UTC - Notes by Gemini.docx` (8,500 B) — SHA256: `cc6196a3b2fd...`
+
+## 05_Gems_And_Logs (83 files)
+
+- `$$P _cdot V = n _cdot R _cdot T$$-3e56dcefda7af9f4.txt` (1,642 B) — SHA256: `1ed5b58d9544...`
+- `7c10c7e0-a6cb-46ba-97e4-304856c35-feba1013e4bddcda.txt` (14,736 B) — SHA256: `b643d0e1eb70...`
+- `895c3bf5-0f84-49ca-b63a-b8ed1ae09-8f2ece6265f393ed.txt` (4,742 B) — SHA256: `c7e59d7886c3...`
+- `895c3bf5-0f84-49ca-b63a-b8ed1ae09-feba1013e4bddcda.txt` (4,742 B) — SHA256: `c7e59d7886c3...` *(duplicate of `05_Gems_And_Logs/895c3bf5-0f84-49ca-b63a-b8ed1ae09-8f2ece6265f393ed.txt`)*
+- `[Content_Types]-619dc0ad83381e39.xml` (24,600 B) — SHA256: `797fd6782a41...`
+- `[Content_Types]-a43b791f441955b0.xml` (24,600 B) — SHA256: `797fd6782a41...` *(duplicate of `05_Gems_And_Logs/[Content_Types]-619dc0ad83381e39.xml`)*
+- `[Content_Types]-f800b9d9a0945840.xml` (24,600 B) — SHA256: `797fd6782a41...` *(duplicate of `05_Gems_And_Logs/[Content_Types]-619dc0ad83381e39.xml`)*
+- `__init__-233eb195858c1364.txt` (207 B) — SHA256: `59808fcf1419...`
+- `_Ampathical Logic and the Zerost Spiral-at-2025-10-08T04_42_47.839Z-pinned.txt` (14,310 B) — SHA256: `532f98ce608b...`
+- `_Ampathical Logic and the Zerost Spiral.txt` (14,310 B) — SHA256: `532f98ce608b...` *(duplicate of `05_Gems_And_Logs/_Ampathical Logic and the Zerost Spiral-at-2025-10-08T04_42_47.839Z-pinned.txt`)*
+- `AI Surgical Channel Terminal-4b190b485bfe0b0a.txt` (15,496 B) — SHA256: `258436121e65...`
+- `AI Surgical Channel Terminal-cd5da16a1e2d3fb5.txt` (15,496 B) — SHA256: `258436121e65...` *(duplicate of `05_Gems_And_Logs/AI Surgical Channel Terminal-4b190b485bfe0b0a.txt`)*
+- `ai_studio_code (1)-fba02807ab7d36c2.txt` (1,403 B) — SHA256: `5adfd3268fcd...`
+- `Ampathical life -490cca9535097fa3.txt` (14,338 B) — SHA256: `89d20efcb876...`
+- `Ampmirr.l.l.c.cprs-e88a124e9130a490.txt` (2,080 B) — SHA256: `6b0e77138a0c...`
+- `ARK.yml-at-2025-10-08T04_42_47.819Z-pinned.txt` (736 B) — SHA256: `6162e19325f1...`
+- `ARK.yml.txt` (736 B) — SHA256: `6162e19325f1...` *(duplicate of `05_Gems_And_Logs/ARK.yml-at-2025-10-08T04_42_47.819Z-pinned.txt`)*
+- `atomabreath-at-2025-10-08T04_42_47.861Z-pinned.txt` (4,681 B) — SHA256: `e318a935b6d0...`
+- `atomabreath.txt` (4,681 B) — SHA256: `e318a935b6d0...` *(duplicate of `05_Gems_And_Logs/atomabreath-at-2025-10-08T04_42_47.861Z-pinned.txt`)*
+- `BookOfChanges_1_03_2026_02_07_54-19e78cab03e52fdc.txt` (154 B) — SHA256: `6e7aacd47fd1...`
+- `conversation_1793283831.txt` (1,927 B) — SHA256: `4f08caceacac...`
+- `conversation_1794364530.txt` (5,516 B) — SHA256: `8c739cc56ed3...`
+- `conversation_1794366298.txt` (4,671 B) — SHA256: `8c964d05afb6...`
+- `conversation_1794387543.txt` (13,138 B) — SHA256: `adf4611d00fb...`
+- `conversation_1794394878.txt` (1,607 B) — SHA256: `0452572cea97...`
+- `conversation_1794396038.txt` (1,305 B) — SHA256: `9ce9f02a52d9...`
+- `conversation_1794543468.txt` (5,137 B) — SHA256: `fe38ecc877e4...`
+- `conversation_1794767915.txt` (2,829 B) — SHA256: `b645edfa5050...`
+- `conversation_1795357947.txt` (3,542 B) — SHA256: `53d47368d3d7...`
+- `conversation_1795451281.txt` (949 B) — SHA256: `41522f434b8d...`
+- `conversation_1795871092.txt` (3,058 B) — SHA256: `3cbcde23aaba...`
+- `conversation_1795962964.txt` (43,067 B) — SHA256: `06ed3a47b7fa...`
+- `Copy of ampathical term-373c6d0403708e6f.txt` (20,198 B) — SHA256: `3e959f92dcb5...`
+- `Copyright chants-e88a124e9130a490.txt` (2,373 B) — SHA256: `dba8836eceb5...`
+- `Craftsman built -f91d211aa8181534.txt` (3,223 B) — SHA256: `693a90056d57...`
+- `DUMB LUCK LOGIC-34dff047d6039740.txt` (30,068 B) — SHA256: `278be3a265ab...`
+- `DUMB LUCK LOGIC-39dd0dc8c2ca2c12.txt` (30,068 B) — SHA256: `278be3a265ab...` *(duplicate of `05_Gems_And_Logs/DUMB LUCK LOGIC-34dff047d6039740.txt`)*
+- `DUMB LUCK LOGIC-3aa5dde26ed7122a.txt` (30,068 B) — SHA256: `278be3a265ab...` *(duplicate of `05_Gems_And_Logs/DUMB LUCK LOGIC-34dff047d6039740.txt`)*
+- `DUMB LUCK LOGIC-55aa802731845d94.txt` (30,068 B) — SHA256: `278be3a265ab...` *(duplicate of `05_Gems_And_Logs/DUMB LUCK LOGIC-34dff047d6039740.txt`)*
+- `DUMB LUCK LOGIC-9458c66735750464.txt` (30,068 B) — SHA256: `278be3a265ab...` *(duplicate of `05_Gems_And_Logs/DUMB LUCK LOGIC-34dff047d6039740.txt`)*
+- `DUMB LUCK LOGIC-cbc2d13455faa04a.txt` (30,068 B) — SHA256: `278be3a265ab...` *(duplicate of `05_Gems_And_Logs/DUMB LUCK LOGIC-34dff047d6039740.txt`)*
+- `E(6171) = E_0-e88a124e9130a490.txt` (41 B) — SHA256: `352cae9ff82f...`
+- `extraction_summary.txt` (14,224 B) — SHA256: `121c40941323...`
+- `gemini-code-1777338244412-4e3af267c09bcb8e.txt` (614 B) — SHA256: `581b50331836...`
+- `gemini_generated_video_b6cb8456.mp4-captions(1).txt` (6,032 B) — SHA256: `b493ee6a6e15...`
+- `gemini_generated_video_b6cb8456.mp4-captions.txt` (6,032 B) — SHA256: `b493ee6a6e15...` *(duplicate of `05_Gems_And_Logs/gemini_generated_video_b6cb8456.mp4-captions(1).txt`)*
+- `Gmail.txt` (65 B) — SHA256: `94895bd104dc...`
+- `Google AI Mode - a new way to sea-8444192d7dd41aea.txt` (45 B) — SHA256: `d30d1aa717d0...`
+- `Google AI Mode - a new way to sea-951dca2f6802aaff.txt` (45 B) — SHA256: `d30d1aa717d0...` *(duplicate of `05_Gems_And_Logs/Google AI Mode - a new way to sea-8444192d7dd41aea.txt`)*
+- `https_gemini..txt` (362 B) — SHA256: `b5a5a17db0c4...`
+- `https_mixkit..txt` (93 B) — SHA256: `c6ee479c428e...`
+- `https_www.ins.txt` (62 B) — SHA256: `71ed4b8def1c...`
+- `IO Framework-018c37c890d88c63.txt` (3,412 B) — SHA256: `96942a4393a2...`
+- `It sounds like-018c37c890d88c63.txt` (2,427 B) — SHA256: `49251056ea50...`
+- `Liam_s inheritance -e88a124e9130a490.txt` (141 B) — SHA256: `7a29ba9b9afd...`
+- `LICENSE-005befca9e85e5ce.txt` (1,211 B) — SHA256: `c71e1046b86f...`
+- `Mid draft-52d4b29dcf4bd3cb.txt` (22,743 B) — SHA256: `13f681a02868...`
+- `Mid draft-6c7cd19dd1b2edde.txt` (22,743 B) — SHA256: `13f681a02868...` *(duplicate of `05_Gems_And_Logs/Mid draft-52d4b29dcf4bd3cb.txt`)*
+- `My🦋-2e18eaaf583623e9.txt` (20,133 B) — SHA256: `23357d713438...`
+- `pasted-text-1b9826ae02a8f2d8.txt` (4,025 B) — SHA256: `ac8ee8eb7f2d...`
+- `Pencode_IO Framework-669801fde65039f2.txt` (3,412 B) — SHA256: `96942a4393a2...` *(duplicate of `05_Gems_And_Logs/IO Framework-018c37c890d88c63.txt`)*
+- `PINBLADE_OVERRIDE-8ab6388590f3df9f.txt` (1,389 B) — SHA256: `6d746d3812b6...`
+- `pinbladepro-8ab6388590f3df9f.txt` (1,389 B) — SHA256: `6d746d3812b6...` *(duplicate of `05_Gems_And_Logs/PINBLADE_OVERRIDE-8ab6388590f3df9f.txt`)*
+- `pyhelp-a1dc3026a4fb2b6c.txt` (20,000 B) — SHA256: `02afe4bf44c3...`
+- `run_demo-233eb195858c1364.txt` (1,454 B) — SHA256: `5caa946b9110...`
+- `SHA256SUMS-ed4e7b826806d01e.txt` (1,447 B) — SHA256: `991f757f776d...`
+- `slide113-bc103c9de6977de0.xml` (5,838 B) — SHA256: `52bff252cbee...`
+- `slide151-bc103c9de6977de0.xml` (3,271 B) — SHA256: `d3854e29bce0...`
+- `slideMaster1-5341786cfab5a0eb.xml` (12,063 B) — SHA256: `e98b97cb8e53...`
+- `slideMaster1-74564f4762ae438c.xml` (12,063 B) — SHA256: `e98b97cb8e53...` *(duplicate of `05_Gems_And_Logs/slideMaster1-5341786cfab5a0eb.xml`)*
+- `spfl-2fed6d52e76067cb.txt` (20,053 B) — SHA256: `6516f4f31bee...`
+- `spintfluuid (1)-15483083590bb0ed.txt` (59,788 B) — SHA256: `897f6ef8ca2e...`
+- `spintfluuid (1)-39dd0dc8c2ca2c12.txt` (59,788 B) — SHA256: `897f6ef8ca2e...` *(duplicate of `05_Gems_And_Logs/spintfluuid (1)-15483083590bb0ed.txt`)*
+- `spintfluuid-25c5b0b721435c4b.txt` (59,788 B) — SHA256: `06622f3b0054...`
+- `spintfluuid-aff52a885d8ae47c.txt` (59,788 B) — SHA256: `06622f3b0054...` *(duplicate of `05_Gems_And_Logs/spintfluuid-25c5b0b721435c4b.txt`)*
+- `spintfluuid-bb7bb1288085a1a9.txt` (59,788 B) — SHA256: `06622f3b0054...` *(duplicate of `05_Gems_And_Logs/spintfluuid-25c5b0b721435c4b.txt`)*
+- `theme1-bc103c9de6977de0.xml` (6,986 B) — SHA256: `75c0b820d201...`
+- `Thyrrin_proof.fw-124aa562d0dfcfdb.txt` (17,062 B) — SHA256: `2df316bb74d1...`
+- `Thyrrin_proof.fw-f547f075e2204165.txt` (17,062 B) — SHA256: `2df316bb74d1...` *(duplicate of `05_Gems_And_Logs/Thyrrin_proof.fw-124aa562d0dfcfdb.txt`)*
+- `Thyrrin_proofs.fw-25c5b0b721435c4b.txt` (17,062 B) — SHA256: `2df316bb74d1...` *(duplicate of `05_Gems_And_Logs/Thyrrin_proof.fw-124aa562d0dfcfdb.txt`)*
+- `trigger_config-e7ce6319af69918b.txt` (114 B) — SHA256: `2a5f3c79696b...`
+- `W.A.K. Hodge Protocol Upgraded Co-cd5da16a1e2d3fb5.txt` (48,494 B) — SHA256: `aa02023a5a89...`
+- `Wollygolly-7bfa3225e6f29cc4.txt` (10 B) — SHA256: `3d774dab364d...`
+

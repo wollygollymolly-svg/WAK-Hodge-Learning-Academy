@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>State of Possibilities: Father's Intent Portfolio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #c9a84c;
+    --gold-light: #f0d080;
+    --gold-bright: #ffe066;
+    --gold-dark: #7a5c1e;
+    --bg: #0d0d0d;
+    --bg2: #141210;
+    --panel: #1a1610;
+    --panel-border: rgba(201,168,76,0.35);
+    --text: #e8d8b0;
+    --text-dim: #9a8060;
+    --glow: rgba(201,168,76,0.18);
+  }
+
+  html, body {
+    width: 100%; min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Crimson Pro', Georgia, serif;
+    overflow-x: hidden;
+  }
+
+  /* ── STARFIELD ── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0; z-index: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 80% at 20% 80%, rgba(100,60,0,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 60% at 80% 20%, rgba(100,60,0,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .page {
+    position: relative; z-index: 1;
+    max-width: 1400px; margin: 0 auto;
+    padding: 48px 32px 64px;
+  }
+
+  /* ── TITLE ── */
+  .page-title {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.7rem);
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    text-shadow: 0 0 30px rgba(201,168,76,0.5);
+  }
+  .page-sub {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(0.65rem, 1.3vw, 0.85rem);
+    letter-spacing: 0.3em;
+    color: var(--text-dim);
+    margin-bottom: 48px;
+    text-transform: uppercase;
+  }
+
+  /* ── GRID LAYOUT ── */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 220px 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    gap: 0;
+    align-items: center;
+    justify-items: center;
+    position: relative;
+  }
+
+  /* ── SVG CONNECTORS ── */
+  .connectors {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: visible;
+  }
+  .conn-line {
+    stroke: var(--gold);
+    stroke-width: 1.2;
+    opacity: 0.35;
+    fill: none;
+  }
+  .conn-line-bright {
+    stroke: var(--gold-light);
+    stroke-width: 1.5;
+    opacity: 0.55;
+    fill: none;
+  }
+
+  /* ── HUB NODES (quadrant titles) ── */
+  .hub {
+    background: linear-gradient(135deg, #1f1a0e 0%, #2a2010 60%, #1a1408 100%);
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 0 32px rgba(201,168,76,0.22), inset 0 0 16px rgba(201,168,76,0.06);
+    border-radius: 4px;
+    padding: 16px 22px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 0.8s ease both;
+    min-width: 170px;
+    max-width: 200px;
+  }
+  .hub-icon {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+    display: block;
+    filter: drop-shadow(0 0 8px rgba(201,168,76,0.6));
+  }
+  .hub-title {
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  .hub-proof {
+    font-family: 'Crimson Pro', serif;
+    font-style: italic;
+    font-size: 0.68rem;
+    color: var(--text-dim);
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+
+  /* ── CENTER ── */
+  .center-node {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    position: relative;
+    z-index: 5;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 35%, #3a2a08 0%, #1e1506 45%, #0e0b03 100%);
+    border: 2px solid var(--gold);
+    box-shadow:
+      0 0 0 6px rgba(201,168,76,0.08),
+      0 0 0 14px rgba(201,168,76,0.04),
+      0 0 60px rgba(201,168,76,0.35),
+      inset 0 0 30px rgba(201,168,76,0.12);
+    text-align: center;
+    padding: 24px;
+    animation: pulseGlow 4s ease-in-out infinite;
+  }
+  @keyframes pulseGlow {
+    0%,100% { box-shadow: 0 0 0 6px rgba(201,168,76,0.08), 0 0 0 14px rgba(201,168,76,0.04), 0 0 60px rgba(201,168,76,0.35), inset 0 0 30px rgba(201,168,76,0.12); }
+    50%      { box-shadow: 0 0 0 6px rgba(201,168,76,0.15), 0 0 0 14px rgba(201,168,76,0.08), 0 0 90px rgba(201,168,76,0.5),  inset 0 0 40px rgba(201,168,76,0.18); }
+  }
+  .center-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    color: var(--gold-bright);
+    text-transform: uppercase;
+    line-height: 1.5;
+    text-shadow: 0 0 18px rgba(255,224,102,0.6);
+  }
+  .center-label .big { font-size: 0.75rem; display: block; }
+
+  /* ── LEAF CARDS ── */
+  .leaf {
+    background: linear-gradient(160deg, #1c1710 0%, #141008 100%);
+    border: 1px solid var(--panel-border);
+    border-radius: 3px;
+    padding: 12px 14px;
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 0.9s ease both;
+    max-width: 220px;
+    width: 100%;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  .leaf:hover {
+    border-color: var(--gold);
+    box-shadow: 0 0 20px rgba(201,168,76,0.2);
+  }
+  .leaf-icon {
+    font-size: 1rem;
+    margin-bottom: 4px;
+    display: inline-block;
+    filter: drop-shadow(0 0 6px rgba(201,168,76,0.5));
+  }
+  .leaf-title {
+    font-family: 'Cinzel', serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .leaf-tag {
+    display: inline-block;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold-light);
+    font-size: 0.58rem;
+    letter-spacing: 0.06em;
+    padding: 1px 6px;
+    border-radius: 2px;
+    margin-bottom: 5px;
+    font-family: 'Cinzel', serif;
+  }
+  .leaf ul {
+    list-style: none;
+    padding: 0;
+  }
+  .leaf ul li {
+    font-size: 0.64rem;
+    color: var(--text-dim);
+    padding: 1px 0;
+    padding-left: 10px;
+    position: relative;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+  }
+  .leaf ul li::before {
+    content: '◆';
+    position: absolute; left: 0;
+    color: var(--gold-dark);
+    font-size: 0.4rem;
+    top: 4px;
+  }
+
+  /* ── LIAM BADGE ── */
+  .liam-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #c9a84c 0%, #7a5c1e 100%);
+    border: 2px solid var(--gold-bright);
+    color: #0d0d0d;
+    font-family: 'Cinzel', serif;
+    font-size: 0.62rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    box-shadow: 0 0 18px rgba(201,168,76,0.6);
+    margin-left: 8px;
+    flex-shrink: 0;
+    animation: pulseGlow 3s ease-in-out infinite;
+  }
+
+  /* ── LAYOUT POSITIONS ── */
+  /* Row 1 */
+  .r1-left  { grid-column: 1; grid-row: 1; justify-self: end;   padding-right: 32px; }
+  .r1-hub   { grid-column: 2; grid-row: 1; }
+  .r1-right { grid-column: 3; grid-row: 1; justify-self: start; padding-left: 32px; }
+
+  /* Row 2 */
+  .r2-left  { grid-column: 1; grid-row: 2; justify-self: end;   padding-right: 32px; }
+  /* center occupies col 2 rows 2–4 */
+  .r2-right { grid-column: 3; grid-row: 2; justify-self: start; padding-left: 32px; }
+
+  /* Row 3 */
+  .r3-left  { grid-column: 1; grid-row: 3; justify-self: end;   padding-right: 32px; }
+  .r3-right { grid-column: 3; grid-row: 3; justify-self: start; padding-left: 32px; }
+
+  /* Row 4 */
+  .r4-left  { grid-column: 1; grid-row: 4; justify-self: end;   padding-right: 32px; }
+  .r4-hub   { grid-column: 2; grid-row: 5; }
+  .r4-right { grid-column: 3; grid-row: 4; justify-self: start; padding-left: 32px; }
+
+  /* Row 5 */
+  .r5-left  { grid-column: 1; grid-row: 5; justify-self: end;   padding-right: 32px; }
+  .r5-right { grid-column: 3; grid-row: 5; justify-self: start; padding-left: 32px; }
+
+  /* spacers */
+  .spacer { height: 18px; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── DIVIDER ── */
+  .gold-rule {
+    border: none;
+    border-top: 1px solid rgba(201,168,76,0.2);
+    margin: 48px auto 0;
+    max-width: 600px;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 14px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    color: var(--gold-dark);
+    text-transform: uppercase;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .portfolio-grid {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto;
+    }
+    .r1-left,.r1-hub,.r1-right,
+    .r2-left,.r2-right,
+    .r3-left,.r3-right,
+    .r4-left,.r4-hub,.r4-right,
+    .r5-left,.r5-right,
+    .center-node {
+      grid-column: 1 !important;
+      grid-row: auto !important;
+      justify-self: center !important;
+      padding: 0 0 16px 0 !important;
+      max-width: 340px;
+    }
+    .center-node { margin: 24px auto; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="page-title">State of Possibilities</div>
+  <div class="page-sub">Father's Intent Portfolio</div>
+
+  <div class="portfolio-grid">
+
+    <!-- ═══════════════ ROW 1 ═══════════════ -->
+
+    <!-- TOP LEFT leaf: AkiraCortex -->
+    <div class="leaf r1-left" style="animation-delay:0.1s">
+      <span class="leaf-icon">🔧</span>
+      <div class="leaf-title">AkiraCortex NovaLomus</div>
+      <div class="leaf-tag">Neighborhood Energy Utility · Solar/Biomass</div>
+      <ul>
+        <li>Self-sufficiency &amp; Security</li>
+        <li>Sustainable Legacy</li>
+      </ul>
+    </div>
+
+    <!-- TOP HUB: Infrastructure & Legacy -->
+    <div class="hub r1-hub" style="animation-delay:0.15s">
+      <span class="hub-icon">⚙️</span>
+      <div class="hub-title">Infrastructure<br>&amp; Legacy</div>
+      <div class="hub-proof">The "Physical" Proof</div>
+    </div>
+
+    <!-- TOP RIGHT leaf: DUMB LUCK LOGIC & Zerost-Spiral -->
+    <div class="leaf r1-right" style="animation-delay:0.1s">
+      <span class="leaf-icon">◈</span>
+      <div class="leaf-title">DUMB LUCK LOGIC &amp; Zerost-Spiral</div>
+      <ul>
+        <li>Proprietary Math Frameworks</li>
+        <li>Navigating Chaos</li>
+        <li>Finding Order</li>
+      </ul>
+    </div>
+
+    <!-- ═══════════════ ROW 2 ═══════════════ -->
+
+    <!-- LEFT leaf: Hull Road Site Management -->
+    <div class="leaf r2-left" style="animation-delay:0.2s">
+      <span class="leaf-icon">⚙️</span>
+      <div class="leaf-title">Hull Road Site Management</div>
+      <ul>
+        <li>10-ton Material Removal</li>
+        <li>Property Stewardship</li>
+        <li>Site Preparation</li>
+      </ul>
+    </div>
+
+    <!-- CENTER NODE (spans rows 2–4) -->
+    <div class="center-node" style="grid-column:2;grid-row:2/5;animation-delay:0s">
+      <div class="center-label">
+        <span class="big">State of</span>
+        <span class="big">Possibilities</span>
+        Father's Intent<br>Portfolio
+      </div>
+    </div>
+
+    <!-- RIGHT leaf: Quantum Research -->
+    <div class="leaf r2-right" style="animation-delay:0.2s">
+      <span class="leaf-icon">◈</span>
+      <div class="leaf-title">Quantum Research</div>
+      <ul>
+        <li>Entanglement &amp; Networking Studies</li>
+        <li>Future-Proofing Knowledge</li>
+        <li>Understanding "Next" Reality</li>
+      </ul>
+    </div>
+
+    <!-- ═══════════════ ROW 3 ═══════════════ -->
+
+    <!-- LEFT leaf: ZebraManager System -->
+    <div class="leaf r3-left" style="animation-delay:0.25s">
+      <span class="leaf-icon">💻</span>
+      <div class="leaf-title">ZebraManager System</div>
+      <ul>
+        <li>Industrial Hardware Deployment</li>
+        <li>System Scalability</li>
+        <li>Operational Discipline</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT: Trekstar-FFRS + Liam -->
+    <div class="r3-right" style="animation-delay:0.25s;display:flex;align-items:flex-start;gap:0;">
+      <div class="leaf" style="max-width:200px">
+        <span class="leaf-icon">🚁</span>
+        <div class="leaf-title">Trekstar-FFRS</div>
+        <div class="leaf-tag">Drone First Responder Program</div>
+        <ul>
+          <li>Protective Instinct</li>
+          <li>Technology for Safety</li>
+        </ul>
+      </div>
+      <div class="liam-badge">Liam</div>
+    </div>
+
+    <!-- ═══════════════ ROW 4 ═══════════════ -->
+
+    <!-- LEFT leaf: Educational Foundation -->
+    <div class="leaf r4-left" style="animation-delay:0.3s">
+      <span class="leaf-icon">🎓</span>
+      <div class="leaf-title">Educational Foundation</div>
+      <div class="leaf-tag">May 2026 GED Achievement</div>
+      <ul>
+        <li>Closing Old Chapters</li>
+        <li>Formalizing Path</li>
+      </ul>
+    </div>
+
+    <!-- BOTTOM HUB: Strategic Partnerships (col 2 row 5) -->
+    <!-- placed here in DOM order but positioned below -->
+    <div class="hub r4-hub" style="animation-delay:0.35s">
+      <span class="hub-icon">🤝</span>
+      <div class="hub-title">Strategic<br>Partnerships</div>
+      <div class="hub-proof">The "Community" Proof</div>
+    </div>
+
+    <!-- RIGHT leaf: Logistical Collaborations -->
+    <div class="leaf r4-right" style="animation-delay:0.3s">
+      <span class="leaf-icon">🤝</span>
+      <div class="leaf-title">Logistical Collaborations</div>
+      <ul>
+        <li>Alabama Inventory Move w/ Dobber</li>
+      </ul>
+    </div>
+
+    <!-- ═══════════════ ROW 5 ═══════════════ -->
+
+    <!-- LEFT leaf: Health & Environmental Stewardship -->
+    <div class="leaf r5-left" style="animation-delay:0.35s">
+      <span class="leaf-icon">🚲</span>
+      <div class="leaf-title">Health &amp; Environmental Stewardship</div>
+      <ul>
+        <li>Dumpster-Bike Building</li>
+        <li>Fitness &amp; Resilience</li>
+        <li>Resourcefulness</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT leaf: Professional Networking -->
+    <div class="leaf r5-right" style="animation-delay:0.35s">
+      <span class="leaf-icon">👥</span>
+      <div class="leaf-title">Professional Networking</div>
+      <ul>
+        <li>DataRobot &amp; NVIDIA Engagement</li>
+        <li>Industry Respect</li>
+        <li>Collaboration</li>
+      </ul>
+    </div>
+
+  </div><!-- /.portfolio-grid -->
+
+  <!-- ── BOTTOM TWO HUBS + LEAVES (Personal Evolution / Audio / AI) ── -->
+  <!-- These sit below center, rendered as a flex row for clarity -->
+  <div style="display:flex;justify-content:center;gap:32px;margin-top:24px;flex-wrap:wrap;position:relative;z-index:2;">
+
+    <!-- Personal Evolution Hub -->
+    <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
+
+        <!-- Audio Production leaf -->
+        <div class="leaf" style="max-width:190px;animation-delay:0.4s">
+          <span class="leaf-icon">🎵</span>
+          <div class="leaf-title">Audio Production</div>
+          <div class="leaf-tag">@kadilacwilly</div>
+          <ul>
+            <li>Suno AI Content</li>
+            <li>Creative Voice</li>
+            <li>Digital Literacy</li>
+          </ul>
+        </div>
+
+        <div class="hub" style="align-self:center;animation-delay:0.38s">
+          <span class="hub-icon">🌱</span>
+          <div class="hub-title">Personal<br>Evolution</div>
+          <div class="hub-proof">The "Growth" Proof</div>
+        </div>
+
+        <!-- Intellectual & Ethical Framework hub (right side, same row) -->
+        <div class="hub" style="align-self:center;animation-delay:0.38s">
+          <span class="hub-icon">◈</span>
+          <div class="hub-title">Intellectual &amp;<br>Ethical Framework</div>
+          <div class="hub-proof">The "Logic" Proof</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <hr class="gold-rule">
+  <div class="footer">A Living Document of Intent &amp; Proof ✦ All Rights Reserved</div>
+
+</div><!-- /.page -->
+</body>
+</html>

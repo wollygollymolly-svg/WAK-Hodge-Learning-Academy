@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan-Nexus API Documentation v1.0</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 40px 60px;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #e0e0e0;
+        background-color: #0a0a0a; /* Dark theme background */
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        color: #ffffff;
+        margin-top: 1.5em;
+        margin-bottom: 0.5em;
+        border-bottom: 1px solid #333;
+        padding-bottom: 5px;
+      }
+
+      h1 {
+        font-size: 2.2em;
+        border-bottom: none;
+        margin-bottom: 0.2em;
+        color: #2196f3;
+      }
+      h2 {
+        font-size: 1.6em;
+        margin-top: 2em;
+        color: #00bcd4;
+        border-bottom: 1px solid #00bcd4;
+      }
+      h3 {
+        font-size: 1.3em;
+        margin-top: 1.5em;
+        color: #64b5f6;
+        border-bottom: none;
+      }
+
+      p,
+      li {
+        font-size: 1em;
+        color: #b0b0b0;
+      }
+
+      a {
+        color: #4fc3f7;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      code {
+        font-family: 'Consolas', 'Monaco', monospace;
+        background-color: #1a1a2e;
+        color: #e0e0e0;
+        padding: 2px 4px;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+
+      pre {
+        background-color: #111118;
+        border: 1px solid #333;
+        padding: 15px;
+        overflow-x: auto;
+        border-radius: 5px;
+        margin: 1em 0;
+      }
+
+      pre code {
+        background-color: transparent;
+        padding: 0;
+        color: #a5d6a7; /* Light green for code block text */
+        border: none;
+      }
+
+      /* Status Badges */
+      .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        font-size: 0.75em;
+        font-weight: bold;
+        border-radius: 4px;
+        vertical-align: middle;
+        margin-left: 10px;
+        text-transform: uppercase;
+        color: #000;
+      }
+      .badge-stable {
+        background-color: #66bb6a;
+        color: #fff;
+      } /* Green */
+      .badge-beta {
+        background-color: #ffa726;
+        color: #fff;
+      } /* Orange */
+      .badge-experimental {
+        background-color: #ef5350;
+        color: #fff;
+      } /* Red */
+
+      /* Navigation Tabs Simulation */
+      .nav-tabs {
+        display: flex;
+        border-bottom: 1px solid #333;
+        margin-bottom: 30px;
+        margin-top: 20px;
+      }
+      .nav-tab {
+        padding: 10px 20px;
+        color: #b0b0b0;
+        cursor: pointer;
+        border-bottom: 2px solid transparent;
+        margin-right: 5px;
+      }
+      .nav-tab.active {
+        color: #2196f3;
+        border-bottom: 2px solid #2196f3;
+        font-weight: bold;
+      }
+
+      .version-info {
+        font-size: 0.85em;
+        color: #777;
+        margin-bottom: 30px;
+      }
+
+      .param-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1em 0;
+        font-size: 0.9em;
+      }
+      .param-table th,
+      .param-table td {
+        border: 1px solid #333;
+        padding: 8px 12px;
+        text-align: left;
+        color: #ccc;
+      }
+      .param-table th {
+        background-color: #1a1a2e;
+        color: #fff;
+      }
+
+      .note-box {
+        background-color: #1a1a2e;
+        border-left: 4px solid #2196f3;
+        padding: 10px 15px;
+        margin: 15px 0;
+        font-size: 0.9em;
+      }
+
+      .toc {
+        background-color: #111;
+        padding: 20px;
+        border: 1px solid #333;
+        margin-bottom: 40px;
+        border-radius: 4px;
+      }
+      .toc h4 {
+        margin-top: 0;
+        border-bottom: 1px solid #444;
+        padding-bottom: 10px;
+        color: #eee;
+      }
+      .toc ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+      .toc li {
+        margin-bottom: 5px;
+      }
+      .toc a {
+        color: #aaa;
+        font-size: 0.9em;
+      }
+      .toc a:hover {
+        color: #2196f3;
+      }
+    </style>
+  </head>
+  <body style="">
+    <header>
+      <h1>Titan-Nexus API Documentation v1.0</h1>
+      <p style="font-size: 1.2em; color: #90caf9; margin-top: 0">
+        Multi-Domain Framework for Flow State Management, Mesh Simulation &amp; Thermal Control
+      </p>
+      <div class="version-info">
+        <span class="badge badge-stable" style="margin-left: 0">v1.0.0</span>
+        Last Updated: <strong>2026-02-26</strong>
+      </div>
+    </header>
+
+    <div class="nav-tabs">
+      <div class="nav-tab active">Module 1: Flow Mapper</div>
+      <div class="nav-tab">Module 2: Spiral Mesh</div>
+      <div class="nav-tab">Module 3: Thermal Config</div>
+    </div>
+
+    <div class="toc">
+      <h4>Table of Contents</h4>
+      <ul>
+        <li><a href="#module-1">Module 1: Trade-Lang Flow Mapper API</a></li>
+        <li><a href="#module-2">Module 2: Spiral Mesh Simulator API</a></li>
+        <li><a href="#module-3">Module 3: Thermal System Configuration API</a></li>
+        <li><a href="#appendix">Appendix</a></li>
+      </ul>
+    </div>
+
+    <!-- MODULE 1 -->
+    <section id="module-1">
+      <h2>Module 1: Trade-Lang Flow Mapper API</h2>
+      <p>
+        The Trade-Lang Flow Mapper is a core component responsible for translating binary data streams into logical
+        movement vectors and flow states. It underpins the decision logic for container entry/exit and network topology
+        management.
+      </p>
+
+      <h3>1.1 FlowState Class <span class="badge badge-stable">Stable</span></h3>
+      <p>
+        <strong>Description:</strong> A three-state logic system designed to manage entity location relative to
+        containers or network nodes. Unlike boolean systems, it includes an override state for forced transitions.
+      </p>
+
+      <table class="param-table">
+        <thead>
+          <tr>
+            <th>Constant</th>
+            <th>Value</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>INSIDE</code></td>
+            <td><code>1</code></td>
+            <td>Entity is contained within the target boundary.</td>
+          </tr>
+          <tr>
+            <td><code>OUTSIDE</code></td>
+            <td><code>0</code></td>
+            <td>Entity is external to the target boundary.</td>
+          </tr>
+          <tr>
+            <td><code>OVERRIDE</code></td>
+            <td><code>-1</code></td>
+            <td>Forced state transition or emergency bypass.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <pre><code>class FlowState:
+    INSIDE = 1
+    OUTSIDE = 0
+    OVERRIDE = -1
+
+# Usage Example
+current_state = FlowState.INSIDE
+if current_state == FlowState.INSIDE:
+    print("Entity contained.")</code></pre>
+
+      <div class="note-box">
+        <strong>Integration Note:</strong> These integer values are directly mapped to physical valve states in Module
+        3. Ensure type consistency when serializing data.
+      </div>
+
+      <h3>1.2 Core Functions</h3>
+
+      <h4>map_binary_to_flow(binary_chunk) <span class="badge badge-stable">Stable</span></h4>
+      <p><strong>Description:</strong> Translates 4-bit binary chunks into specific <code>FlowState</code> values.</p>
+      <ul>
+        <li>
+          <strong>Parameters:</strong> <code>binary_chunk (str)</code> - A 4-character binary string (e.g., "0011").
+        </li>
+        <li><strong>Returns:</strong> <code>int</code> - Corresponds to a <code>FlowState</code> constant.</li>
+      </ul>
+      <p><strong>Mapping Logic:</strong></p>
+      <ul>
+        <li><code>"0011"</code> → <code>INSIDE (1)</code></li>
+        <li><code>"1100"</code> → <code>OUTSIDE (0)</code></li>
+        <li><code>"0001"</code> → <code>OVERRIDE (-1)</code></li>
+        <li><em>Default</em> → <code>OUTSIDE (0)</code></li>
+      </ul>
+
+      <h4>trade_lang_compressor(binary_string) <span class="badge badge-stable">Stable</span></h4>
+      <p>
+        <strong>Description:</strong> Compresses raw binary strings into movement profiles using zero-suppression logic
+        to isolate significant "pivot" points.
+      </p>
+      <ul>
+        <li><strong>Parameters:</strong> <code>binary_string (str)</code> - Raw binary input of any length.</li>
+        <li>
+          <strong>Returns:</strong> <code>dict</code> containing input, raw profile, compressed output, and shortcode.
+        </li>
+        <li><strong>Performance:</strong> O(n) time complexity.</li>
+      </ul>
+      <pre><code>result = trade_lang_compressor("1101010100011110")
+print(result["Shortcode"]) 
+# Output: "2n22" (where 'n' represents negative movement)</code></pre>
+
+      <h4>parse_swing_couplers(flow_string) <span class="badge badge-beta">Beta</span></h4>
+      <p>
+        <strong>Description:</strong> Parses coupler sequences from flow notation strings to configure network topology.
+      </p>
+      <ul>
+        <li><strong>Parameters:</strong> <code>flow_string (str)</code> - Standardized flow notation string.</li>
+        <li><strong>Returns:</strong> <code>list</code> of coupler objects.</li>
+      </ul>
+
+      <h4>
+        zerost_spiral_injector(pivots, coupler_seq, entropy_threshold=0.5)
+        <span class="badge badge-experimental">Experimental</span>
+      </h4>
+      <p>
+        <strong>Description:</strong> Injects movement pivots into the spiral mesh while monitoring system entropy.
+        Triggers purge events if thresholds are exceeded.
+      </p>
+      <ul>
+        <li>
+          <strong>Parameters:</strong>
+          <ul>
+            <li><code>pivots (list[int])</code>: Movement vectors (e.g., [2, -2, 2]).</li>
+            <li><code>coupler_seq (list)</code>: Configuration sequence.</li>
+            <li><code>entropy_threshold (float)</code>: 0.0 to 1.0 (Default: 0.5).</li>
+          </ul>
+        </li>
+        <li><strong>Returns:</strong> <code>dict</code> with flow path, current entropy, and purge status.</li>
+      </ul>
+      <div class="note-box">
+        <strong>Status Codes:</strong> <code>NORMAL</code>, <code>PURGE_EVENT</code>,
+        <code>CRITICAL_FAILURE</code> (Entropy &gt; 0.95).
+      </div>
+
+      <h4>final_protocol_run(binary_input, entropy_threshold=0.7) <span class="badge badge-beta">Beta</span></h4>
+      <p>
+        <strong>Description:</strong> Executes the complete end-to-end protocol pipeline: compression, coupling,
+        injection, and entropy monitoring.
+      </p>
+      <pre><code># Full Pipeline Execution
+data = "1101-0101-0001-1110"
+report = final_protocol_run(data, entropy_threshold=0.6)
+
+if report["status"] == "CRITICAL_FAILURE":
+    initiate_emergency_dump()
+else:
+    print("Final Path:", report["flow_path"])</code></pre>
+    </section>
+
+    <!-- MODULE 2 -->
+    <section id="module-2">
+      <h2>Module 2: Spiral Mesh Simulator API</h2>
+      <p>
+        The Spiral Mesh Simulator manages large-scale entity interactions, from millions to trillions of units. It uses
+        predictive asynchronous meshing to maintain performance.
+      </p>
+
+      <h3>2.1 Phase Simulation Functions</h3>
+
+      <h4>
+        simulate_phase_4(num_spirals, atoms_per_spiral, cluster_size=10) <span class="badge badge-stable">Stable</span>
+      </h4>
+      <p>
+        <strong>Description:</strong> Simulates a predictive asynchronous mesh capable of managing billion-scale entity
+        loads.
+      </p>
+      <ul>
+        <li>
+          <strong>Parameters:</strong>
+          <ul>
+            <li><code>num_spirals (int)</code>: 100 - 10,000 spirals.</li>
+            <li><code>atoms_per_spiral (int)</code>: 1M - 100M entities.</li>
+            <li><code>cluster_size (int)</code>: Grouping factor (Default: 10).</li>
+          </ul>
+        </li>
+        <li><strong>Returns:</strong> <code>dict</code> containing load metrics and system status.</li>
+      </ul>
+      <p><strong>Status Thresholds:</strong></p>
+      <ul>
+        <li>Load &lt; 500: <strong>Stable</strong></li>
+        <li>Load 500 - 50,000: <strong>Legend</strong> (Scalable &gt; 10B atoms)</li>
+        <li>Load &gt; 50,000: <strong>Critical</strong></li>
+      </ul>
+
+      <h4>
+        simulate_titan_mesh(num_spirals, atoms_per_spiral, cluster_size=100)
+        <span class="badge badge-experimental">Experimental</span>
+      </h4>
+      <p>
+        <strong>Description:</strong> Titan-scale simulation for trillion-atom capacity. Generates Trade-Lang shortcodes
+        for state compression.
+      </p>
+      <ul>
+        <li>
+          <strong>Parameters:</strong>
+          <ul>
+            <li><code>num_spirals</code>: 1,000 - 100,000.</li>
+            <li><code>atoms_per_spiral</code>: Up to 1 billion.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Returns:</strong> <code>dict</code> including "Shortcode" and "Status" (TITAN_STABLE /
+          TITAN_CRITICAL).
+        </li>
+      </ul>
+
+      <h4>
+        simulate_phase_6_hyper_mesh(instances=10, population=23_472_956) <span class="badge badge-beta">Beta</span>
+      </h4>
+      <p>
+        <strong>Description:</strong> Stress test for critical mass scenarios. Features auto-triggered oscillation
+        damping.
+      </p>
+      <ul>
+        <li>
+          <strong>Status Codes:</strong>
+          <ul>
+            <li><code>NORMAL</code> (Load &lt; 200)</li>
+            <li><code>CRITICAL_MASS</code> (Load 200-500) - Requires compression.</li>
+            <li><code>MESH_COLLAPSE</code> (Load &gt; 500)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>2.2 Synchronization &amp; Stability Functions</h3>
+
+      <h4>dual_spiral_sync(spiral_a_entropy, spiral_b_entropy) <span class="badge badge-stable">Stable</span></h4>
+      <p>
+        <strong>Description:</strong> Synchronizes two spirals, triggering offload balancing if entropy differential
+        exceeds 0.3.
+      </p>
+      <pre><code>status = dual_spiral_sync(0.8, 0.4)
+# Returns: { "offload_active": True, "direction": "A-&gt;B", ... }</code></pre>
+
+      <h4>
+        apply_oscillation_damping(mesh_load, oscillation_frequency) <span class="badge badge-stable">Stable</span>
+      </h4>
+      <p><strong>Description:</strong> Applies a damping algorithm (factor 0.58) to prevent resonance.</p>
+      <ul>
+        <li><strong>Trigger:</strong> Frequency &gt; 10 Hz OR Amplitude &gt; 0.5x Load.</li>
+        <li><strong>Convergence:</strong> Typically 3-5 cycles.</li>
+      </ul>
+
+      <h4>simulate_critical_failure() <span class="badge badge-stable">Stable</span></h4>
+      <p>
+        <strong>Description:</strong> Simulates a critical entropy failure (&gt;95%) to test recovery protocols (immediate
+        offload + aggressive purge).
+      </p>
+
+      <h3>2.3 FlowEngine Class <span class="badge badge-stable">Stable</span></h3>
+      <p>
+        <strong>Description:</strong> Object-oriented interface for flow management. <em>Note: Not thread-safe.</em>
+      </p>
+      <ul>
+        <li><code>push(container_id)</code>: Enter container.</li>
+        <li><code>pop()</code>: Exit current container.</li>
+        <li><code>override(target_container)</code>: Force transition.</li>
+      </ul>
+    </section>
+
+    <!-- MODULE 3 -->
+    <section id="module-3">
+      <h2>Module 3: Thermal System Configuration API</h2>
+      <p>
+        This module bridges the digital simulation with physical thermal control systems, managing valves and zones
+        based on flow states.
+      </p>
+
+      <h3>3.1 JSON Configuration Format</h3>
+      <p><strong>Schema:</strong> <code>[spiral_index, mesh_enabled, thermal_sync_enabled]</code></p>
+      <p><strong>Example:</strong> <code>[0, true, true]</code></p>
+      <ul>
+        <li><code>0</code>: Integer index of current spiral.</li>
+        <li><code>true</code>: Boolean flag for active mesh synchronization.</li>
+        <li><code>true</code>: Boolean flag for thermal system enabling.</li>
+      </ul>
+
+      <h3>3.2 FlowState-to-Valve Mapping <span class="badge badge-stable">Stable</span></h3>
+      <p><strong>Valve Control Logic:</strong></p>
+      <table class="param-table">
+        <thead>
+          <tr>
+            <th>FlowState</th>
+            <th>Value</th>
+            <th>Valve Action</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>INSIDE</td>
+            <td>1</td>
+            <td>OPEN</td>
+            <td>Cooling water active.</td>
+          </tr>
+          <tr>
+            <td>OUTSIDE</td>
+            <td>0</td>
+            <td>CLOSED</td>
+            <td>Cooling suspended.</td>
+          </tr>
+          <tr>
+            <td>OVERRIDE</td>
+            <td>-1</td>
+            <td>EMERGENCY_OPEN</td>
+            <td>Maximum flow bypass.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Response Time:</strong> &lt;50ms actuation latency.</p>
+
+      <h3>3.3 Thermal Zone Management <span class="badge badge-beta">Beta</span></h3>
+      <p><strong>Zone Definitions:</strong></p>
+      <ul>
+        <li><strong>Zone 1:</strong> Energy Input (400-800°F) - Solar/Stove</li>
+        <li><strong>Zone 2:</strong> Power Generation (200-400°F) - Stirling Engine</li>
+        <li><strong>Zone 3:</strong> Cooling/Recycling (72-150°F) - NH₃ Absorption</li>
+        <li><strong>Zone 4:</strong> Thermal Sink (72°F) - River Rock Battery</li>
+      </ul>
+
+      <p><strong>API Functions:</strong></p>
+      <ul>
+        <li><code>get_zone_temperature(zone_id)</code></li>
+        <li><code>set_zone_flow_state(zone_id, flow_state)</code></li>
+        <li><code>get_thermal_cascade_status()</code></li>
+      </ul>
+    </section>
+
+    <!-- APPENDIX -->
+    <section id="appendix">
+      <h2>Appendix</h2>
+
+      <h3>A. Integration Examples</h3>
+      <p>Sample Python Client Library usage:</p>
+      <pre><code>import titan_nexus as tn
+
+# Initialize Engine
+engine = tn.FlowEngine()
+
+# Configure Thermal Sync
+config = [0, True, True]
+tn.configure_thermal(config)
+
+# Run Simulation
+try:
+    result = tn.simulate_phase_4(num_spirals=500, atoms_per_spiral=10_000_000)
+    print(f"Simulation Status: {result['Status']}")
+except Exception as e:
+    print(f"Error: {e}")</code></pre>
+
+      <h3>B. Error Codes</h3>
+      <table class="param-table">
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Description</th>
+            <th>Resolution</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>E101</td>
+            <td>Invalid Binary Format</td>
+            <td>Ensure input string contains only '0' and '1'.</td>
+          </tr>
+          <tr>
+            <td>E205</td>
+            <td>Entropy Limit Exceeded</td>
+            <td>Initiate aggressive purge or reduce injection rate.</td>
+          </tr>
+          <tr>
+            <td>E302</td>
+            <td>Valve Actuation Timeout</td>
+            <td>Check physical connection to Zone controller.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>C. License &amp; Support</h3>
+      <p>Released under <strong>MIT License</strong>.</p>
+      <p>For enterprise support, contact the Titan-Nexus development team or visit the community Discord.</p>
+    </section>
+  
+
+</body></html>
